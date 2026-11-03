@@ -78,11 +78,11 @@ alias DEVICECONSOLE='(cd /Users/NotAlexNoyle/Downloads/Operating-Systems/Mobile/
 alias gitls='git ls-tree --full-tree -r HEAD'
 alias GITLS='git ls-tree --full-tree -r HEAD'
 
-# iplist main executer from https://github.com/NotAlexNoyle/iplist
+# iplist main executer from https://git.trueog.net/NotAlexNoyle/iplist
 alias ip='~/Downloads/Code/Bash/iplist/iplist.sh'
 alias IP='~/Downloads/Code/Bash/iplist/iplist.sh'
 
-# iplist clean executer from https://github.com/NotAlexNoyle/iplist
+# iplist clean executer from https://git.trueog.net/NotAlexNoyle/iplist
 alias ipclean='~/Downloads/Code/Bash/iplist/clean.sh'
 alias IPCLEAN='~/Downloads/Code/Bash/iplist/clean.sh'
 
